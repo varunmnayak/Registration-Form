@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Registration Form</h2>
+
+    <div id="successMsg" class="success-message">
+        Registration successful!
+    </div>
+
+    <form id="registrationForm" novalidate>
+
+        <label>First Name <span>*</span></label>
+        <input type="text" id="fname">
+        <small class="error" id="fnameError"></small>
+
+        <label>Last Name <span>*</span></label>
+        <input type="text" id="lname">
+        <small class="error" id="lnameError"></small>
+
+        <label>Email <span>*</span></label>
+        <input type="email" id="email">
+        <small class="error" id="emailError"></small>
+
+        <label>Contact <span>*</span></label>
+        <input type="tel" id="contact" placeholder="Enter 10-digit number">
+        <small class="error" id="contactError"></small>
+
+        <label>Gender <span>*</span></label>
+        <div class="gender-group">
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+            <input type="radio" name="gender" value="other"> Other
+        </div>
+        <small class="error" id="genderError"></small>
+
+        <label>Date of Birth <span>*</span></label>
+        <input type="date" id="dob">
+        <small class="error" id="dobError"></small>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+<script src="../JS/script.js"></script>
+</body>
+</html>
